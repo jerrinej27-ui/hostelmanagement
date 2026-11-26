@@ -1,0 +1,6 @@
+{
+  "name": "Apex Smart Hostel Management System",
+  "description": "Production-grade AI-powered hostel management system with 3D digital twin, VLM blueprint analysis, and verified workflows across 6 user roles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
